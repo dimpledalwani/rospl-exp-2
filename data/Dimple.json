@@ -1,0 +1,21 @@
+{
+  "name": "Dimple",
+  "bio": "I am a frontend developer",
+  "links": [
+    {
+      "name": "dimpledalwani",
+      "url": "https://github.com/dimpledalwani",
+      "icon": "FaGithub"
+    },
+    {
+      "name": "Connect with me on LinkedIn",
+      "url": "https://www.linkedin.com/in/your-profile",
+      "icon": "FaLinkedin"
+    },
+    {
+      "name": "Follow me on Twitter",
+      "url": "https://twitter.com/your-handle",
+      "icon": "FaTwitter"
+    }
+  ]
+}
